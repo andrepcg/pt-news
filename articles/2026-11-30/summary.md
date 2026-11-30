@@ -1,29 +1,28 @@
 ### 🗞️ Destaques
-- A greve nacional de trabalhadores da saúde e não docentes provoca perturbações em serviços públicos e escolas. [Trabalhadores da Saúde e não docentes fazem greve nacional](link) [Greve nacional na saúde e nas escolas provoca perturbações](link)
-- **Espanha** regista uma viragem à direita, com maioria do **PP** e do **Vox**, enquanto **Pedro Sánchez** admite a derrota. [Espanha vira à direita após maioria do PP e do Vox](link)
-- Os **EUA** anunciam o abate de um drone naval iraniano no estreito de Ormuz, e **Teerão** ameaça com retaliação e uma crise económica sem precedentes. [EUA abatem drone naval iraniano no estreito de Ormuz enquanto Teerão ameaça com retaliação](link)
-- O **FC Porto** vence o **Sporting** por **2-0** e deixa os rivais a **12 pontos**. [FC Porto vence o Sporting por 2-0 e deixa os rivais a 12 pontos](link)
+- A greve nacional dos trabalhadores da saúde e dos não docentes provoca perturbações em hospitais e escolas. [ (link)](https://www.publico.pt/2026/11/30/sociedade/noticia/trabalhadores-saude-nao-docentes-greve-nacional-servicos-minimos-hospitais-2196742)
+- Um sismo de magnitude **7,4** atinge as Aleutas, no Alasca, mas o alerta de tsunami é posteriormente cancelado. [(link)](https://www.rtp.pt/noticias/mundo/sismo-de-magnitude-7-4-atinge-ilhas-aleutas-no-alasca_n1782448), [(link)](https://www.rtp.pt/noticias/mundo/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-aleutas-no-alasca_n1782468)
+- **Kim Jong-un** visita a China para reforçar a aproximação bilateral, com Pequim a assegurar um protocolo de elevado nível. [(link)](https://www.rtp.pt/noticias/mundo/kim-jong-un-visita-china-em-plena-aproximacao-bilateral_n1782440), [(link)](https://www.publico.pt/2026/11/30/mundo/noticia/kim-jongun-vai-china-protocolo-alto-pequim-ja-deu-2196744)
 
 ### 🇵🇹 Portugal
-- O **Banco Alimentar** recolhe mais de **2.086 toneladas** de alimentos em dois dias. [Banco Alimentar recolhe mais de 2.086 toneladas de alimentos em dois dias](link)
-- Portugal surge com a maior incidência de cancro do estômago na Europa, segundo o título da notícia. [Portugal lidera casos de cancro do estômago na Europa](link)
-- É inaugurada uma central híbrida que combina energia hídrica e solar. [Portugal inaugura central híbrida que combina energia hídrica e solar](link)
-- O Passe Ferroviário Verde passa a ser utilizável na **Fertagus**. [Passe Ferroviário Verde passa a poder ser utilizado na Fertagus](link)
-- A **GNR** alerta para burlas na compra online de pellets para aquecimento. [GNR alerta para burlas na compra online de pellets](link)
+- O Banco Alimentar recolhe **2.086 toneladas** de alimentos em dois dias. [(link)](https://www.rtp.pt/noticias/noticiario-antena1/9h-banco-alimentar-recolheu-mais-de-duas-mil-toneladas-de-alimentos_a1_1782488)
+- Portugal inaugura uma central híbrida que combina energia hídrica e solar. [(link)](https://pt.euronews.com/2026/11/30/portugal-inaugura-central-hibrida-pioneira-que-combina-energia-hidrica-e-solar)
+- Mais de **60 municípios** receberam menos de metade das verbas aprovadas do PRR. [(link)](https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/um-quinto-dos-municipios-ainda-tem-mais-de-metade-do-prr-por-receber)
+- Um sindicato denuncia falta de anestesiologistas e esperas de até quatro anos no Hospital Dona Estefânia. [(link)](https://www.rtp.pt/noticias/pais/sindicato-denuncia-falta-de-anestesiologistas-no-hospital-pediatrico-dona-estefania_n1782489)
+- A GNR alerta para burlas nas compras online de pellets para aquecimento. [(link)](https://www.dn.pt/sociedade/gnr-alerta-para-burlas-na-compra-online-de-pellets)
 
 ### 🌍 Mundo
-- Um sismo de magnitude **7,4** atinge as ilhas Aleutas, no Alasca, e o alerta de tsunami é posteriormente cancelado. [Sismo de magnitude 7,4 atinge as Aleutas e alerta de tsunami é cancelado](link)
-- **Kim Jong-un** visita a China a convite de **Xi Jinping**, num contexto de aproximação bilateral. [Kim Jong-un visita a China com o mais elevado protocolo de sempre](link)
-- Um surto de ébola no Congo provoca pelo menos **6.000 mortos**, segundo as notícias divulgadas. [Surto de ébola no Congo já provocou pelo menos 6.000 mortos](link)
-- **Rodrigo Duterte** começa a ser julgado por alegados crimes contra a humanidade no Tribunal Penal Internacional. [Rodrigo Duterte começa a ser julgado por crimes contra a humanidade](link)
-- A Estónia fecha a fronteira com a Rússia após uma alegada tentativa de sabotagem. [Estónia fecha fronteira com a Rússia após alegada tentativa de sabotagem](link)
+- O Exército norte-americano anuncia ter abatido um drone naval iraniano no estreito de Ormuz, enquanto Teerão ameaça retaliação. [(link)](https://www.rtp.pt/noticias/mundo/exercito-norte-americano-anuncia-abate-de-drone-naval-no-estreito-de-ormuz_n1782446), [(link)](https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-promete-criar-a-maior-crise-economica-do-seculo-se-eua-voltarem-a-atacar)
+- O **PP** vence as eleições em Espanha e o **Vox** ganha capacidade de negociação política. [(link)](https://pt.euronews.com/2026/11/30/espanha-vira-a-direita-pp-e-vox-vencem-sanchez-admite-derrota)
+- Um ataque com arma branca numa escola sul-coreana faz pelo menos **dois feridos**. [(link)](https://www.rtp.pt/noticias/mundo/pelo-menos-dois-feridos-em-ataque-com-arma-branca-numa-escola-na-coreia-do-sul_n1782458)
+- **Rodrigo Duterte** começa a ser julgado por alegados crimes contra a humanidade no Tribunal Penal Internacional. [(link)](https://observador.pt/2026/11/30/ex-presidente-filipino-rodrigo-duterte-comeca-a-ser-julgado-por-crimes-contra-humanidade/)
+- A ONU alerta para a expansão de centros de burla online na América Latina. [(link)](https://www.rtp.pt/noticias/mundo/onu-alerta-para-a-chegada-a-america-latina-de-centros-de-burla-online_n1782484)
 
 ### 💵 Economia
-- A prestação da casa aumenta em dezembro devido à subida das taxas Euribor, atingindo o valor mais elevado em dois anos. [Euribor agrava prestação da casa em dezembro para máximos de dois anos](link)
-- Termina o prazo para pagar a última prestação do **IMI de 2025**; nove municípios aplicam agravamentos. [Termina prazo para pagar a última prestação do IMI; nove municípios aplicaram agravamentos](link)
-- A atividade industrial chinesa contrai pelo segundo mês consecutivo em novembro, enquanto a Fitch prevê uma queda anual de **15%** nas vendas de casas novas até 2028. [China regista nova contração da atividade industrial em novembro](link) [Fitch prevê queda de 15% nas vendas de casas novas na China até 2028](link)
-- O fundo **KKR** compra uma posição maioritária na **Logoplaste**. [Fundo KKR compra posição maioritária na Logoplaste](link)
-- Mais de **60 municípios** ainda receberam menos de metade das verbas aprovadas do **PRR**. [Mais de 60 municípios ainda receberam menos de metade das verbas aprovadas do PRR](link)
+- A atividade industrial da China contrai pelo segundo mês consecutivo em novembro. [(link)](https://www.rtp.pt/noticias/economia/atividade-industrial-da-china-contrai-pelo-segundo-mes-consecutivo-em-novembro_n1782447)
+- A Fitch prevê uma queda anual de **15%** nas vendas de casas novas na China até 2028. [(link)](https://www.rtp.pt/noticias/economia/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028_n1782457)
+- A Euribor agrava em dezembro a prestação da casa, que atinge o valor mais elevado em dois anos. [(link)](https://eco.sapo.pt/2026/11/30/prestacao-da-casa-agrava-se-em-dezembro-para-o-valor-mais-alto-em-dois-anos/)
+- O fundo **KKR** compra uma posição maioritária na **Logoplaste**. [(link)](https://eco.sapo.pt/2026/11/30/fundo-kkr-e-o-novo-acionista-maioritario-da-logoplaste/)
+- O prazo para pagar a última prestação do IMI de 2025 termina, com nove municípios a aplicarem agravamentos. [(link)](https://eco.sapo.pt/2026/11/30/nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025/)
 
 ### ⚽ Desporto
-- O **FC Porto** vence o **Sporting** por **2-0** no clássico e amplia a vantagem para **12 pontos**. [FC Porto vence o Sporting por 2-0 e deixa os rivais a 12 pontos](link)
+- O **FC Porto** vence o **Sporting** por **2-0** e deixa os rivais a 12 pontos. [(link)](https://www.noticiasaominuto.com/desporto/3092251/por-ca-ole-ole-dragao-mata-leao-com-outro-andamento)

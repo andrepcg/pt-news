@@ -1,0 +1,20 @@
+### 🗞️ Destaques
+- Trabalhadores da saúde e pessoal não docente realizam uma greve nacional, com impacto em serviços públicos. [Trabalhadores da Saúde e não docentes fazem greve nacional](https://rr.pt/noticia/pais/2026/11/30/trabalhadores-da-saude-e-nao-docentes-em-greve-esta-segunda-feira/495621)
+- Um sismo de magnitude **7,4** atinge as ilhas Aleutas, no Alasca, mas o alerta de tsunami é posteriormente cancelado. [Sismo de magnitude 7,4 atinge as Aleutas e alerta de tsunami é cancelado](https://www.rtp.pt/noticias/mundo/sismo-de-magnitude-7-4-atinge-ilhas-aleutas-no-alasca_n1782448) [(link)](https://www.rtp.pt/noticias/mundo/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-aleutas-no-alasca_n1782468)
+- **Kim Jong-un** visita a China a convite de **Xi Jinping**, numa nova fase de aproximação bilateral. [Kim Jong-un visita a China para reforçar a aproximação bilateral](https://www.rtp.pt/noticias/mundo/kim-jong-un-visita-china-em-plena-aproximacao-bilateral_n1782440)
+
+### 🇵🇹 Portugal
+- O Banco Alimentar recolhe mais de **2.086 toneladas** de alimentos em dois dias. [Banco Alimentar recolhe mais de 2.086 toneladas de alimentos](https://rr.pt/noticia/pais/2026/11/30/banco-alimentar-recolhe-mais-de-duas-mil-toneladas-de-alimentos/495618)
+- Portugal lidera a incidência de cancro do estômago na Europa, segundo um artigo sobre a necessidade de reforçar o rastreio. [Portugal lidera casos de cancro do estômago na Europa](https://www.publico.pt/2026/11/30/ciencia/noticia/portugal-lidera-casos-cancro-estomago-europa-rastreio-resposta-2196505)
+- É inaugurada uma central híbrida que combina produção de energia hídrica e solar. [Portugal inaugura central híbrida que combina energia hídrica e solar](https://pt.euronews.com/2026/11/30/portugal-inaugura-central-hibrida-pioneira-que-combina-energia-hidrica-e-solar)
+
+### 🌍 Mundo
+- Mais de metade dos **97 mil** novos casos de VIH registados na Europa são diagnosticados tardiamente. [Mais de metade dos novos casos de VIH na Europa foram diagnosticados tardiamente](https://rr.pt/noticia/pais/2026/11/30/mais-de-metade-dos-97-mil-casos-de-vih-foram-diagnosticados-tardiamente/495620)
+- Um ataque com arma branca numa escola sul-coreana provoca pelo menos **dois feridos**. [Ataque com arma branca numa escola sul-coreana faz pelo menos dois feridos](https://www.rtp.pt/noticias/mundo/pelo-menos-dois-feridos-em-ataque-com-arma-branca-numa-escola-na-coreia-do-sul_n1782458)
+- Israel autoriza o destacamento de uma força de estabilização em Gaza. [Israel autoriza força de estabilização em Gaza](https://observador.pt/2026/11/30/israel-autoriza-destacamento-da-forca-de-estabilizacao-em-gaza/)
+- A Estónia fecha a fronteira com a Rússia após uma alegada tentativa de sabotagem. [Estónia fecha fronteira com a Rússia após alegada tentativa de sabotagem](https://pt.euronews.com/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-alegada-tentativa-de-sabotagem)
+
+### 💵 Economia
+- A Euribor aumenta a prestação da casa em dezembro para o valor mais alto em dois anos. [Euribor agrava prestação da casa em dezembro para máximos de dois anos](https://eco.sapo.pt/2026/11/30/prestacao-da-casa-agrava-se-em-dezembro-para-o-valor-mais-alto-em-dois-anos/)
+- Termina o prazo para o pagamento da prestação do IMI de **2025**. [Contribuintes têm até hoje para pagar o IMI de 2025](https://eco.sapo.pt/2026/11/30/atencao-proprietarios-e-o-ultimo-dia-para-pagar-o-imi/)
+- A atividade industrial chinesa contrai-se pelo segundo mês consecutivo, enquanto a Fitch prevê uma queda anual de **15%** nas vendas de casas novas até 2028. [China regista nova contração da atividade industrial em novembro](https://www.rtp.pt/noticias/economia/atividade-industrial-da-china-contrai-pelo-segundo-mes-consecutivo-em-novembro_n1782447) [(link)](https://www.rtp.pt/noticias/economia/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028_n1782457)

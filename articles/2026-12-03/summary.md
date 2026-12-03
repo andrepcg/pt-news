@@ -1,29 +1,38 @@
 ### 🗞️ Destaques
-- Os ataques russos contra a Ucrânia provocam **pelo menos 24 mortos** e atingem a embaixada alemã em Kyiv. “Ataques russos matam pelo menos 24 pessoas em várias zonas da Ucrânia” [(link)](https://pt.euronews.com/2026/12/03/pelo-menos-24-mortos-em-ataques-russos-por-toda-a-ucrania-quatro-pessoas-morreram-em-centr)
-- O **El Niño** deverá prolongar-se até março, agravando secas, cheias e incêndios e ameaçando a agricultura. “El Niño deverá prolongar-se até março e já agrava secas, cheias e incêndios” [(link)](https://www.rtp.pt/noticias/mundo/el-nino-deve-continuar-ate-pelo-menos-marco-preve-organizacao-meteorologica-mundial_n1783062)
-- O Parlamento debate a recusa do Governo em aplicar **IVA zero no cabaz alimentar** e aumentar as pensões. “Parlamento debate recusa do Governo em aplicar IVA Zero e aumentar pensões” [(link)](https://rr.pt/noticia/politica/2026/12/03/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-pensoes/496007/)
+
+- Os ataques russos na Ucrânia fazem **pelo menos 24 mortos** e atingem a embaixada alemã em Kyiv. [(link)](https://www.noticiasaominuto.com/mundo/3093765/embaixada-da-alemanha-na-ucrania-atingida-por-ataque-russo)
+- O Parlamento debate a recusa do Governo em aplicar **IVA zero** no cabaz alimentar e aumentar as pensões. [(link)](https://rr.pt/noticia/politica/2026/12/03/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-pensoes/496007/)
+- A Organização Meteorológica Mundial prevê que o **El Niño** se prolongue pelo menos até março, agravando secas, cheias e incêndios. [(link)](https://www.rtp.pt/noticias/mundo/el-nino-deve-continuar-ate-pelo-menos-marco-preve-organizacao-meteorologica-mundial_n1783062)
+- **“Habitação”** é escolhida como Palavra do Ano de 2026 em Portugal. [(link)](https://www.rtp.pt/noticias/pais/palavra-do-ano-e-habitacao_n1783095)
 
 ### 🇵🇹 Portugal
-- As condenações por homicídio em contexto de violência doméstica atingem o máximo desde 2021, com **27 pessoas condenadas** em 2025. “Condenações por homicídio em violência doméstica atingem máximo desde 2021” [(link)](https://www.rtp.pt/noticias/pais/condenados-por-homicidio-em-contexto-de-violencia-domestica-em-2025-com-valor-mais-alto-desde-2021_n1783077)
-- **Quatro em cada dez pessoas com deficiência motora** continuam desempregadas, apesar das qualificações, segundo um estudo. “Quatro em cada dez pessoas com deficiência motora continuam desempregadas” [(link)](https://www.rtp.pt/noticias/pais/40-das-pessoas-com-deficiencia-motora-vivem-desempregadas-em-portugal_n1783083)
-- O IPO do Porto só consegue marcar para fevereiro biópsias de doentes com suspeita de cancro da mama. “IPO do Porto só consegue marcar para fevereiro biópsias por suspeita de cancro da mama” [(link)](https://www.rtp.pt/noticias/pais/ipo-do-porto-esta-a-marcar-biopsias-a-doentes-com-suspeitas-de-cancro-da-mama-para-fevereiro_n1783098)
-- A garantia pública para o crédito à habitação jovem é prolongada até ao final de **2027**. “Garantia pública para crédito à habitação jovem prolongada até ao fim de 2027” [(link)](https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/garantia-publica-no-credito-jovem-prolongada-ate-ao-fim-de-2027)
+
+- Quatro em cada dez pessoas com deficiência motora continuam desempregadas, apesar das qualificações. [(link)](https://www.rtp.pt/noticias/pais/40-das-pessoas-com-deficiencia-motora-vivem-desempregadas-em-portugal_n1783083)
+- As condenações por homicídio em contexto de violência doméstica atingem em 2025 o valor mais elevado desde 2021, com **27 pessoas condenadas**. [(link)](https://www.rtp.pt/noticias/pais/condenados-por-homicidio-em-contexto-de-violencia-domestica-em-2025-com-valor-mais-alto-desde-2021_n1783077)
+- O IPO do Porto agenda para fevereiro biópsias de doentes com suspeita de cancro da mama. [(link)](https://www.rtp.pt/noticias/pais/ipo-do-porto-esta-a-marcar-biopsias-a-doentes-com-suspeitas-de-cancro-da-mama-para-fevereiro_n1783098)
+- A PSP regista mais de **28 mil infrações** por excesso de velocidade até outubro. [(link)](https://www.publico.pt/2026/12/03/sociedade/noticia/psp-registou-28-mil-infraccoes-excesso-velocidade-ate-outubro-2197061)
 
 ### 🌍 Mundo
-- **5.680 pessoas** fogem de novos ataques em Cabo Delgado, Moçambique, ao longo de três dias. “Mais de 5.680 pessoas fogem de ataques em Cabo Delgado, Moçambique” [(link)](https://cnnportugal.iol.pt/mocambique/montepuez/mocambique-pelo-menos-5-680-pessoas-fugiram-em-tres-dias-apos-ataques/20261203/6b1121ed0cf2c0fc744b86de)
-- O Supremo sul-coreano confirma uma pena de **cinco anos de prisão** para a ex-primeira-dama Kim Keon-hee. “Supremo sul-coreano confirma cinco anos de prisão para Kim Keon-hee” [(link)](https://www.rtp.pt/noticias/mundo/supremo-confirma-cinco-anos-de-prisao-para-ex-primeira-dama-sul-coreana_n1783054)
-- A União Europeia prepara restrições aos vistos para cidadãos russos, associadas a preocupações de segurança. “UE prepara restrições aos vistos para cidadãos russos” [(link)](https://pt.euronews.com/2026/12/03/uniao-europeia-procura-restringir-vistos-para-russos-apos-ataques-hibridos)
-- O Governo timorense assina um acordo para desenvolver projetos de gás. “Governo timorense assina acordo para desenvolver projetos de gás” [(link)](https://www.rtp.pt/noticias/economia/governo-timorense-assina-acordo-para-impulsionar-projetos-do-gas_n1783050)
+
+- **5.680 pessoas** fogem de novos ataques em Cabo Delgado, Moçambique, no espaço de três dias. [(link)](https://www.rtp.pt/noticias/mundo/mocambique-pelo-menos-5-680-pessoas-fugiram-em-tres-dias-apos-ataques_n1783061)
+- Um estudo aponta para uma China com maior influência externa, mas menor margem para reformas internas, enquanto empresas europeias receiam ficar entre Pequim e Bruxelas. [(link)](https://www.rtp.pt/noticias/economia/china-entra-em-2027-com-maior-influencia-externa-mas-menor-margem-para-reformas-internas_n1783056) [(link)](https://www.noticiasaominuto.com/mundo/3093750/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue)
+- O Supremo sul-coreano confirma **cinco anos de prisão** para a ex-primeira-dama **Kim Keon-hee**. [(link)](https://www.rtp.pt/noticias/mundo/supremo-confirma-cinco-anos-de-prisao-para-ex-primeira-dama-sul-coreana_n1783054)
+- A União Europeia prepara restrições aos vistos para cidadãos russos, após alegados ataques híbridos. [(link)](https://pt.euronews.com/2026/12/03/uniao-europeia-procura-restringir-vistos-para-russos-apos-ataques-hibridos)
 
 ### 💵 Economia
-- A economia portuguesa deverá acelerar no final de 2026, mas enfrenta um início de **2027** difícil, segundo a CIP e o ISEG. “Economia portuguesa deve acelerar no final de 2026, mas terá início difícil em 2027” [(link)](https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/iseg-e-cip-nao-preveem-surpresa-no-pib-e-admitem-inicio-duro-de-2027)
-- A banca continuará a financiar o Fundo de Resolução em 2027, apesar da decisão do Tribunal Constitucional. “Banca continuará a financiar o Fundo de Resolução em 2027” [(link)](https://eco.sapo.pt/2026/12/03/banca-vai-continuar-a-financiar-fundo-de-resolucao-em-2027-apesar-do-chumbo-do-constitucional/)
-- Portugal ultrapassa **70 mil carros elétricos novos vendidos**. “Mais de 70 mil carros elétricos novos já foram vendidos em Portugal” [(link)](https://www.jornaldenegocios.pt/empresas/automovel/detalhe/ja-se-venderam-mais-de-70-mil-carros-eletricos-novos)
 
-### 💻 Tecnologia e Ciência
-- O CEO da Nvidia, **Jensen Huang**, será ouvido no Senado norte-americano sobre a exportação de chips para a China. “CEO da Nvidia será ouvido pelo Senado dos EUA sobre exportação de chips para a China” [(link)](https://pt.euronews.com/2026/12/03/estados-unidos-ouvem-em-publico-ceo-da-nvidia-jensen-huang-em-inquerito-aos-chips)
-- O Instagram restringe conteúdos gerados por inteligência artificial que não estejam identificados. “Instagram vai limitar conteúdos gerados por IA sem identificação” [(link)](https://www.dn.pt/sociedade/instagram-restringe-contedos-de-inteligncia-artificial-sem-etiqueta)
-- A sonda Gaia divulga um mapa com **dois mil milhões de estrelas** e milhares de potenciais exoplanetas. “Gaia divulga mapa de dois mil milhões de estrelas e milhares de potenciais exoplanetas” [(link)](https://www.rtp.pt/noticias/mundo/sonda-gaia-revela-um-mapa-de-dois-mil-milhoes-de-estrelas-e-potenciais-exoplanetas_n1783037)
+- A economia portuguesa deverá acelerar no final de 2026, mas poderá enfrentar um início difícil em 2027. [(link)](https://www.eco.sapo.pt/2026/12/03/barometro-cip-iseg-preve-aceleracao-do-crescimento-em-cadeia-no-final-do-ano/)
+- A banca continuará a financiar o Fundo de Resolução em 2027, apesar do chumbo do Tribunal Constitucional. [(link)](https://eco.sapo.pt/2026/12/03/banca-vai-continuar-a-financiar-fundo-de-resolucao-em-2027-apesar-do-chumbo-do-constitucional/)
+- A garantia pública para o crédito à habitação jovem é prolongada até ao fim de 2027. [(link)](https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/garantia-publica-no-credito-jovem-prolongada-ate-ao-fim-de-2027)
+- Mais de **70 mil carros elétricos novos** já foram vendidos em Portugal. [(link)](https://www.jornaldenegocios.pt/empresas/automovel/detalhe/ja-se-venderam-mais-de-70-mil-carros-eletricos-novos)
 
 ### ⚽ Desporto
-- O Flamengo oficializa a saída do treinador português **Leonardo Jardim** depois da conquista do título brasileiro. “Flamengo oficializa saída de Leonardo Jardim após título brasileiro” [(link)](https://www.noticiasaominuto.com/desporto/3093731/oficial-leonardo-jardim-deixa-o-flamengo-apos-ser-campeao-no-brasil)
+
+- O **Flamengo** oficializa a saída do treinador português **Leonardo Jardim** depois da conquista do campeonato brasileiro. [(link)](https://www.noticiasaominuto.com/desporto/3093731/oficial-leonardo-jardim-deixa-o-flamengo-apos-ser-campeao-no-brasil)
+- **Botafogo** e **Internacional** descem de divisão, enquanto o **Grêmio** garante a permanência no Brasileirão. [(link)](https://www.record.pt/internacional/paises/brasil/detalhe/brasileirao-chega-ao-fim-botafogo-e-internacional-despromovidos-com-desfecho-insolito)
+
+### 🔬 Ciência e tecnologia
+
+- A sonda **Gaia** divulga um mapa de **dois mil milhões de estrelas** e milhares de potenciais exoplanetas. [(link)](https://www.rtp.pt/noticias/mundo/sonda-gaia-revela-um-mapa-de-dois-mil-milhoes-de-estrelas-e-potenciais-exoplanetas_n1783037)
+- O Instagram anuncia restrições a conteúdos gerados por inteligência artificial sem identificação. [(link)](https://www.rtp.pt/noticias/mundo/rede-social-instagram-restringe-conteudos-de-inteligencia-artificial-sem-etiqueta_n1783036)
+- Os EUA e empresas tecnológicas aceleram a transição para a criptografia pós-quântica perante riscos associados à inteligência artificial. [(link)](https://pt.euronews.com/2026/12/03/estados-unidos-apelam-a-criptografia-pos-quantica-com-apoio-das-empresas-tecnologicas)

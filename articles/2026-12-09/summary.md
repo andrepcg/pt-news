@@ -1,26 +1,30 @@
 ### 🗞️ Destaques
-- Os portugueses são os cidadãos da União Europeia mais preocupados com o aumento do custo de vida e os que mais pedem respostas políticas, segundo os dados divulgados hoje. — *Portugueses são os que mais pedem respostas na UE ao aumento do custo de vida* [(link)](https://www.rtp.pt/noticias/economia/portugueses-sao-os-que-mais-pedem-respostas-na-ue-ao-aumento-do-custo-de-vida_n1784199)
-- A redação final do **Orçamento do Estado para 2027** pode ser enviada hoje para Belém, embora a data ainda não esteja confirmada. — *Orçamento do Estado para 2027 pode chegar hoje a Belém* [(link)](https://www.noticiasaominuto.com/politica/3096408/redacao-final-do-oe-fixada-hoje-mas-e-incerta-data-de-saida-para-belem)
-- Um ataque atribuído aos **Houthis** atingiu a torre Kingdom Center, em Riade, e provocou **13 feridos**. — *Ataque atribuído aos Houthis provoca 13 feridos em Riade* [(link)](https://observador.pt/2026/12/09/houthis-atingem-torre-do-kingdom-center-em-riade-e-fazem-13-feridos/)
-- A Reserva Federal norte-americana prepara uma nova subida das taxas de juro, apesar da pressão de **Donald Trump** para um corte. — *Fed prepara nova subida de juros apesar da pressão de Trump* [(link)](https://www.jornaldenegocios.pt/mercados/detalhe/trump-exige-corte-de-juros-mas-fed-prepara-nova-subida)
+
+- O **Orçamento do Estado para 2027** pode chegar hoje a Belém, enquanto os partidos intensificam o debate sobre a privatização da **TAP**. [(link)](https://observador.pt/liveblogs/envio-do-oe2027-para-belem-pode-acontecer-ja-hoje/), [(link)](https://www.noticiasaominuto.com/economia/3096475/tap-proposta-para-100-vigora-ate-autoridades-europeias-se-pronunciarem)
+- Os portugueses são os cidadãos da **União Europeia** mais preocupados com o aumento do custo de vida e os que mais exigem respostas. [(link)](https://www.rtp.pt/noticias/economia/portugueses-sao-os-que-mais-pedem-respostas-na-ue-ao-aumento-do-custo-de-vida_n1784199)
+- Um ataque atribuído aos **Houthis** danifica a torre Kingdom Center, em Riade, e provoca **13 feridos**. [(link)](https://www.publico.pt/2026/12/09/mundo/noticia/arranhaceus-riad-danificado-ataque-houthis-2197641)
 
 ### 🇵🇹 Portugal
-- A proposta da **Lufthansa** para comprar **100% da TAP** aumenta a urgência da discussão sobre a privatização, enquanto os partidos apresentam posições divergentes. — *Venda de 100% da TAP à Lufthansa torna-se urgente* [(link)](https://eco.sapo.pt/2026/12/09/prazo-de-validade-da-proposta-da-lufthansa-torna-urgente-discussao-sobre-venda-de-100-da-tap-diz-pinto-luz/)
-- A Plataforma Digital da Justiça volta a estar acessível após um ciberataque, embora outros sites institucionais continuem afetados. — *Plataforma Digital da Justiça volta a estar acessível após ciberataque* [(link)](https://www.noticiasaominuto.com/pais/3096414/apos-ciberataque-site-do-ministerio-da-justica-ja-esta-acessivel)
-- Hong Kong suspende a importação de carne de aves e ovos de **Trancoso** devido a um foco de gripe aviária. — *Hong Kong proíbe importação de aves e ovos de Trancoso devido à gripe aviária* [(link)](https://observador.pt/2026/12/09/hong-kong-proibe-importacao-de-carne-de-ave-de-trancoso-devido-a-gripe-aviaria/)
-- As rendas poderão aumentar até **42 euros em Lisboa** e **32 euros em Faro** no próximo ano. — *Rendas podem subir até 42 euros em Lisboa e 32 euros em Faro* [(link)](https://cnnportugal.iol.pt/rendas-2027/atualizacao-rendas/rendas-podem-subir-ate-42-euros-em-lisboa-e-32-euros-em-faro-no-proximo-ano-saiba-porque/20261209/6b18fec60cf29f111c0f639f)
-- Portugal desce para a categoria “restrito” num índice de direitos civis, após intervenções policiais. — *Portugal desce para a categoria “restrito” em direitos civis* [(link)](https://www.rtp.pt/noticias/pais/direitos-civis-portugal-cai-para-restrito-apos-intervencoes-policiais_v1784221)
+
+- A Plataforma Digital da Justiça volta a estar acessível após um ciberataque, embora outros sites institucionais continuem afetados. [(link)](https://www.noticiasaominuto.com/pais/3096414/apos-ciberataque-site-do-ministerio-da-justica-ja-esta-acessivel)
+- As rendas podem aumentar até **42 euros em Lisboa** e **32 euros em Faro** no próximo ano. [(link)](https://cnnportugal.iol.pt/rendas-2027/atualizacao-rendas/rendas-podem-subir-ate-42-euros-em-lisboa-e-32-euros-em-faro-no-proximo-ano-saiba-porque/20261209/6b18f1c30cf29f111c0f639f)
+- **Hong Kong** proíbe a importação de aves e ovos de Trancoso devido a um caso de gripe aviária. [(link)](https://www.dn.pt/internacional/hong-kong-probe-importao-de-carne-de-ave-de-trancoso-devido-gripe-aviria)
+- O sindicato dos médicos alerta para o risco de colapso nas urgências de **Chaves, Vila Real e Lamego**. [(link)](https://rr.pt/noticia/pais/2026/12/09/sindicato-dos-medicos-alerta-para-risco-de-colapso-nas-urgencias-de-chaves-vila-real-e-lamego/496726/)
+- A PSP deteta mais de **8.600 condutores** com excesso de álcool até novembro. [(link)](https://www.dn.pt/sociedade/psp-apanhou-8607-condutores-com-excesso-de-lcool-este-ano-e-mais-de-metade-acabaram-detidos)
 
 ### 🌍 Mundo
-- O parlamento israelita prepara para quinta-feira a votação do Governo liderado por **Gadi Eisenkot**. — *Israel prepara votação do Governo liderado por Gadi Eisenkot* [(link)](https://pt.euronews.com/2026/12/09/israel-parlamento-reune-se-quinta-feira-para-votar-governo-de-gadi-eisenkot)
-- A **Coreia do Norte** lança vários mísseis balísticos de curto alcance para o Mar do Japão. — *Coreia do Norte lança vários mísseis balísticos para o Mar do Japão* [(link)](https://www.rtp.pt/noticias/mundo/coreia-do-norte-lanca-varios-misseis-balisticos-de-curto-alcance-no-mar-do-japao_n1784227)
-- A Rússia ataca com drones um centro comercial e várias empresas no sudoeste da Ucrânia; **Volodymyr Zelensky** acusa Trump de não querer uma vitória ucraniana. — *Rússia ataca centro comercial e empresas no sudoeste da Ucrânia* [(link)](https://www.noticiasaominuto.com/mundo/3096444/ucrania-russia-ataca-um-centro-comercial-e-varias-empresas)
-- O Governo francês enfrenta novas moções de censura. — *Partido no poder em França enfrenta novas moções de censura* [(link)](https://www.rtp.pt/noticias/mundo/franca-primeiro-ministro-enfrenta-novas-mocoes-de-censura_v1784210)
-- **Nancy Pelosi** despede-se do Congresso dos Estados Unidos após quatro décadas. — *Nancy Pelosi termina carreira de quatro décadas no Congresso dos EUA* [(link)](https://www.publico.pt/2026/12/09/mundo/noticia/nancy-pelosi-poe-fim-carreira-quatro-decadas-congresso-2197643)
+
+- A Reserva Federal dos EUA prepara uma nova subida das taxas de juro, apesar da pressão de **Donald Trump** para um corte. [(link)](https://www.jornaldenegocios.pt/mercados/detalhe/trump-exige-corte-de-juros-mas-fed-prepara-nova-subida)
+- A **Coreia do Norte** lança vários mísseis balísticos de curto alcance para o Mar do Japão. [(link)](https://www.rtp.pt/noticias/mundo/coreia-do-norte-lanca-varios-misseis-balisticos-de-curto-alcance-no-mar-do-japao_n1784227)
+- A Rússia ataca um centro comercial e empresas no sudoeste da Ucrânia, enquanto **Volodymyr Zelensky** acusa Trump de não querer uma vitória ucraniana. [(link)](https://www.noticiasaominuto.com/mundo/3096444/ucrania-russia-ataca-um-centro-comercial-e-varias-empresas)
+- O parlamento israelita prepara a votação do Governo liderado por **Gadi Eisenkot**, prevista para quinta-feira. [(link)](https://pt.euronews.com/2026/12/09/israel-parlamento-reune-se-quinta-feira-para-votar-governo-de-gadi-eisenkot)
+- A OMS falha as metas de combate à malária e os casos voltam a aumentar em 2025. [(link)](https://www.rtp.pt/noticias/mundo/metas-da-organizacao-mundial-da-saude-falham-e-malaria-volta-a-subir-em-2025_n1784228)
 
 ### 💵 Economia
-- O **Spotify** anuncia um corte de cerca de **400 postos de trabalho** no âmbito de uma reestruturação. — *Spotify anuncia corte de cerca de 400 postos de trabalho* [(link)](https://www.noticiasaominuto.com/tech/3096468/spotify-em-reestruturacao-400-postos-a-menos-e-impacto-da-ia-no-setor)
-- A União Europeia reforça as regras para os serviços de nuvem, enquanto a Microsoft pede limites para a inteligência artificial. — *UE reforça regras da nuvem enquanto Microsoft pede limites para a IA* [(link)](https://pt.euronews.com/2026/12/09/uniao-europeia-aperta-regras-da-nuvem-microsoft-pede-limites-a-ia)
+
+- A **Spotify** anuncia um corte de cerca de **400 postos de trabalho** no âmbito de uma reestruturação. [(link)](https://www.noticiasaominuto.com/tech/3096468/spotify-em-reestruturacao-400-postos-a-menos-e-impacto-da-ia-no-setor)
+- A União Europeia reforça as regras para os serviços de computação em nuvem, enquanto a **Microsoft** pede limites para a inteligência artificial. [(link)](https://pt.euronews.com/2026/12/09/uniao-europeia-aperta-regras-da-nuvem-microsoft-pede-limites-a-ia)
 
 ### ⚽ Desporto
-- O **FC Porto** visita o **Liverpool** à procura de pontos num jogo decisivo para a Liga dos Campeões. — *FC Porto visita Liverpool à procura de pontos na Liga dos Campeões* [(link)](https://www.rtp.pt/noticias/liga-dos-campeoes/liga-dos-campeoes-liverpool-aponta-a-vitoria-frente-ao-fc-porto_v1784220)
+
+- O **FC Porto** visita o **Liverpool** num jogo decisivo da Liga dos Campeões, à procura de pontos. [(link)](https://www.rtp.pt/noticias/liga-dos-campeoes/liga-dos-campeoes-liverpool-aponta-a-vitoria-frente-ao-fc-porto_v1784220)

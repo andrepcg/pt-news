@@ -1,25 +1,33 @@
 ### 🗞️ Destaques
-- **Gadi Eisenkot** assume o cargo de primeiro-ministro de Israel após afastar **Benjamin Netanyahu**, prometendo promover a unidade nacional. [(link)](https://www.rtp.pt/noticias/mundo/eisenkot-reune-governo-e-diz-assumir-cargo-num-momento-muito-dificil_n1784723), [(link)](https://cnnportugal.iol.pt/israel/gadi-eisenkot/o-nosso-dever-e-promover-a-unidade-entre-o-povo-diz-gadi-eisenkot-nas-suas-primeiras-acoes-como-primeiro-ministro-de-israel/20261211/6b1bb6cd0cf29f111c0f67d1)
-- **Ursula von der Leyen** anuncia que não se recandidata a um terceiro mandato na presidência da Comissão Europeia, em **2029**. [(link)](https://www.rtp.pt/noticias/mundo/ursula-von-der-leyen-nao-vai-candidatar-se-a-terceiro-mandato-na-comissao-europeia_n1784722), [(link)](https://www.dn.pt/economia/ursula-von-der-leyen-anuncia-sada-da-comisso-europeia-em-2029-ao-descartar-recandidatura)
-- O Irão proíbe, durante **dois anos**, a passagem pelo estreito de Ormuz de navios com escala em Israel. [(link)](https://www.rtp.pt/noticias/guerra-no-medio-oriente/teerao-proibe-navegacao-no-estreito-de-ormuz-de-navios-com-escala-em-israel_n1784731), [(link)](https://observador.pt/2026/12/11/irao-proibe-por-dois-anos-navegacao-no-estreito-de-ormuz-de-navios-com-escala-em-israel/)
+
+- **Gadi Eisenkot** assume o cargo de Primeiro-Ministro de Israel após afastar **Benjamin Netanyahu**, apelando à unidade nacional. [(link)](https://www.rtp.pt/noticias/mundo/novo-governo-em-israel-eisenkot-apela-a-unidade-no-muro-das-lamentacoes_n1784755)
+- O Governo prepara uma reforma profunda da Educação, com **Inglês desde o 1.º ano**, mais professores no início da escolaridade e **Matemática obrigatória**. [(link)](https://www.publico.pt/2026/12/11/sociedade/noticia/reforma-ensino-governo-quer-ingles-obrigatorio-1-ano-fim-areas-secundario-2197934)
+- Os enfermeiros cumprem uma greve nacional por melhores salários, condições de trabalho e contratação de mais profissionais. [(link)](https://www.rtp.pt/noticias/noticiario-antena1/8h-enfermeiros-em-greve-pedem-aumentos-salariais_a1_1784753)
 
 ### 🇵🇹 Portugal
-- Os enfermeiros fazem greve por melhores salários, condições de trabalho e contratação de mais profissionais. [(link)](https://www.rtp.pt/noticias/pais/enorme-carencia-enfermeiros-em-greve-por-aumento-de-salarios-e-mais-meios-humanos_n1784745), [(link)](https://www.publico.pt/2026/12/11/sociedade/noticia/enfermeiros-greve-sextafeira-melhores-salarios-recursos-humanos-2197928)
-- O Governo prepara uma reforma do ensino obrigatório, com **Inglês desde o 1.º ano**, mais professores no início da escolaridade e **Matemática obrigatória**. [(link)](https://www.rr.pt/noticia/pais/2026/12/11/governo-prepara-revolucao-no-ensino-obrigatorio-ingles-desde-o-1-ano-e-fim-dos-cursos-por-areas-no-secundario/497081/?utm_medium=rss), [(link)](https://www.sabado.pt/portugal/detalhe/mais-professores-logo-no-1-ano-e-matematica-obrigatoria-as-alteracoes-que-o-governo-prepara-na-educacao)
-- A GNR alerta para os riscos criminais e legais de ceder contas bancárias a terceiros, no contexto das chamadas “mulas bancárias”. [(link)](https://www.rtp.pt/noticias/economia/gnr-alerta-para-os-riscos-legais-de-ceder-contas-bancarias-a-terceiros_n1784750), [(link)](https://observador.pt/2026/12/11/gnr-alerta-para-os-riscos-legais-de-ceder-contas-bancarias-a-terceiros/)
+
+- O relatório do **Pacto da Saúde 2030** apresenta mais de **300 compromissos**, incluindo um registo único por doente e um plano de recursos humanos para dez anos. [(link)](https://www.noticiasaominuto.com/pais/3097854/pr-divulga-relatorio-para-pacto-da-saude-que-ficara-em-debate-publico)
+- A **PJ** desmantela um esquema de fraude em carregamentos de veículos elétricos, com prejuízos superiores a **2,5 milhões de euros**. [(link)](https://www.rtp.pt/noticias/pais/volt-russo-detido-em-operacao-contra-alegada-fraude-na-mobilidade-eletrica_n1784762)
+- O Conselho da Europa pede a Portugal mais determinação nas medidas anticorrupção e nas declarações de património. [(link)](https://www.rtp.pt/noticias/economia/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao_n1784761)
+- A GNR alerta para os riscos legais e criminais de ceder contas bancárias a terceiros, prática associada a “mulas bancárias”. [(link)](https://www.rtp.pt/noticias/economia/gnr-alerta-para-os-riscos-legais-de-ceder-contas-bancarias-a-terceiros_n1784750)
+- A gripe aviária já afetou **500 mil aves** em Portugal, levando outros países a restringir importações. [(link)](https://www.noticiasaominuto.com/economia/3097830/gripe-aviaria-ja-infetou-500-mil-aves-ca-la-fora-proibem-se-importacoes)
 
 ### 🌍 Mundo
+
+- **Ursula von der Leyen** anuncia que não se recandidata a um terceiro mandato à frente da Comissão Europeia em **2029**. [(link)](https://www.rtp.pt/noticias/mundo/ursula-von-der-leyen-nao-vai-candidatar-se-a-terceiro-mandato-na-comissao-europeia_n1784722)
+- O Irão proíbe, durante **dois anos**, a passagem pelo estreito de Ormuz de navios com escala em Israel. [(link)](https://www.rtp.pt/noticias/guerra-no-medio-oriente/teerao-proibe-navegacao-no-estreito-de-ormuz-de-navios-com-escala-em-israel_n1784731)
 - Ataques russos com mísseis e drones provocam pelo menos **quatro mortos** em várias regiões da Ucrânia. [(link)](https://pt.euronews.com/2026/12/11/ataques-russos-em-varias-regioes-da-ucrania-matam-pelo-menos-quatro-pessoas)
-- A Coreia do Norte declara irreversível o seu programa nuclear e rejeita a desnuclearização. [(link)](https://www.noticiasaominuto.com/mundo/3097741/coreia-do-norte-avisa-seul-e-washington-para-irreversibilidade-de-programa-nuclear), [(link)](https://cnnportugal.iol.pt/coreia-do-norte/desnuclearizacao/pyongyang-classifica-desnuclearizacao-como-inimiga-e-critica-reuniao-entre-seul-e-washington/20261211/6b1b95500cf29f111c0f67c0)
-- A ONU anuncia a abertura de dois novos pontos de passagem entre as duas partes de Chipre. [(link)](https://www.rtp.pt/noticias/mundo/guterres-anuncia-novos-pontos-de-passagem-entre-as-duas-partes-da-ilha-dividida-de-chipre_n1784733)
+- A ONU anuncia dois novos pontos de passagem entre as partes divididas de Chipre. [(link)](https://www.rtp.pt/noticias/mundo/guterres-anuncia-novos-pontos-de-passagem-entre-as-duas-partes-da-ilha-dividida-de-chipre_n1784733)
 - O cultivo de papoila do ópio em Myanmar atinge o nível mais elevado dos últimos **21 anos**, segundo a ONU. [(link)](https://www.rtp.pt/noticias/mundo/cultivo-da-papoila-do-opio-em-myanmar-atinge-nivel-mais-alto-em-21-anos-segundo-a-onu_n1784724)
 
 ### 💵 Economia
-- As bolsas mundiais descem devido a uma nova vaga de vendas nas empresas tecnológicas, com a Bolsa de Lisboa a abrir a perder **1,26%**. [(link)](https://www.noticiasaominuto.com/economia/3097811/bolsa-de-lisboa-abre-a-cair-1-26#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed), [(link)](https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia)
-- A China critica o plano comercial da União Europeia para reduzir a dependência de fornecedores chineses e alerta para perturbações no comércio e no investimento. [(link)](https://observador.pt/2026/12/11/china-diz-que-novo-plano-comercial-de-bruxelas-vai-perturbar-comercio-e-investimento/)
-- Uma campanha recorde de azeite deverá travar a subida dos preços em **2027**. [(link)](https://www.jornaldenegocios.pt/empresas/detalhe/azeite-com-campanha-recorde-devera-congelar-precos-em-2027), [(link)](https://eco.sapo.pt/2026/12/11/azeite-com-campanha-recorde-devera-congelar-precos-em-2027/)
 
-### 🎭 Cultura e Ciência
-- Morre **Don McLean**, cantor de “American Pie”, aos **81 anos**. [(link)](https://pt.euronews.com/2026/12/11/don-mclean-cantor-de-american-pie-morre-aos-81-anos-na-california)
+- As bolsas mundiais recuam com uma nova vaga de vendas nas tecnológicas, enquanto a bolsa de Lisboa abre a perder **1,26%**. [(link)](https://www.noticiasaominuto.com/economia/3097811/bolsa-de-lisboa-abre-a-cair-1-26)
+- O preço do petróleo cai quase **5%**, com o Brent a aproximar-se dos **86 dólares**, perante expectativas de alívio no conflito do Médio Oriente. [(link)](https://www.rtp.pt/noticias/mundo/expectativas-de-alivio-no-conflito-do-medio-oriente-levam-a-queda-de-quase-5-do-petroleo_n1784774)
+- Jovens poderão financiar até **100%** da primeira casa através de uma nova garantia pública. [(link)](https://eco.sapo.pt/2026/12/11/bcp-recebe-mais-60-milhoes-de-garantia-publica-para-jovens-financiarem-ate-100-compra-de-casa/)
+
+### 🔬 Ciência e Cultura
+
+- Portugal obtém quase **14 milhões de euros** em bolsas europeias de investigação. [(link)](https://www.publico.pt/2026/12/11/ciencia/noticia/ciencia-portuguesa-portugal-arrecada-quase-14-milhoes-euros-bolsas-europeias-2197866)
 - Um romance inédito de **John le Carré** é descoberto numa biblioteca de Oxford. [(link)](https://www.rtp.pt/noticias/cultura/romance-inedito-do-escritor-john-le-carre-descoberto-em-biblioteca-de-oxford_n1784751)
-- Um transplante testicular permite a um homem estéril desde a infância produzir espermatozoides. [(link)](https://www.noticiasaominuto.com/mundo/3097752/homem-esteril-desde-crianca-produz-espermatozoides-apos-transplante-testicular-pioneiro)
+- Morre **Don McLean**, cantor de “American Pie”, aos **81 anos**. [(link)](https://pt.euronews.com/2026/12/11/don-mclean-cantor-de-american-pie-morre-aos-81-anos-na-california)

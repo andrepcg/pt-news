@@ -1,27 +1,25 @@
 ### 🗞️ Destaques
-
-- Um ciberataque aos **Jogos Santa Casa** expõe dados de uma pequena fração de apostadores. [(link)](https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027/)
-- Explosões numa fábrica de explosivos na **Sérvia** provocam cerca de **700 feridos** e várias mortes, segundo as informações disponíveis. [(link)](https://www.rtp.pt/noticias/mundo/explosao-em-fabrica-de-explosivos-na-servia-faz-700-feridos-e-varios-mortos_n1785028/)
-- Manifestações pelo direito à habitação decorrem em **18 cidades portuguesas**, no âmbito de um dia nacional de luta contra os preços das casas. [(link)](https://www.publico.pt/2026/12/12/sociedade/noticia/manifestacoes-direito-habitacao-mobilizam-18-cidades-neste-sabado-2198095)
+- Um ciberataque aos **Jogos Santa Casa** expõe dados de uma pequena fração de apostadores. **Ciberataque aos Jogos Santa Casa expôs dados de uma pequena fração de apostadores** [(link)](https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027)
+- Manifestações pelo direito à habitação mobilizam **18 cidades** portuguesas. **Manifestações pelo direito à habitação mobilizam 18 cidades** [(link)](https://www.publico.pt/2026/12/12/sociedade/noticia/manifestacoes-direito-habitacao-mobilizam-18-cidades-neste-sabado-2198095)
+- Uma explosão numa fábrica de explosivos na Sérvia provoca cerca de **700 feridos** e várias mortes, segundo as informações disponíveis. **Explosão numa fábrica de explosivos na Sérvia provoca mais de 700 feridos e várias mortes** [(link)](https://www.rtp.pt/noticias/mundo/explosao-em-fabrica-de-explosivos-na-servia-faz-700-feridos-e-varios-mortos_n1785028)
+- O Congresso dos EUA aprova o orçamento e evita uma paralisação do Governo federal antes do Natal. **Congresso dos EUA evita paralisação do Governo federal antes do Natal** [(link)](https://www.sabado.pt/mundo/detalhe/congresso-norte-americano-evita-paralisacao-do-governo-federal-antes-do-natal)
 
 ### 🇵🇹 Portugal
-
-- O Governo prepara uma reforma do ensino e o Ministro da Educação pede um consenso alargado para alterar o sistema educativo. [(link)](https://www.rtp.pt/noticias/noticiario-antena1/5h-ministro-da-educacao-pede-consenso-alargado-para-reformar-ensino_a1_1785021)
-- Portugal assinala **50 anos** das primeiras eleições autárquicas democráticas, com iniciativas nos **308 municípios**. [(link)](https://www.noticiasaominuto.com/pais/3098458/poder-local-comemora-50-anos-de-eleicoes-com-sessoes-em-308-municipios)
-- Militares da **GNR** e da **PSP** são acusados de tráfico de pessoas e de exploração de imigrantes em herdades do Alentejo. [(link)](https://observador.pt/2026/12/12/gnr-e-psp-acusados-de-trafico-de-pessoas-e-milicia-privada-em-herdades-do-alentejo-onde-imigrantes-eram-explorados/)
-- **Évora** prepara a programação para ser Capital Europeia da Cultura em **2027**. [(link)](https://www.noticiasaominuto.com/pais/3098484/2027-evora-vai-ser-capital-europeia-da-cultura-com-vagar-e-a-pensar-no-futuro)
+- Portugal assinala **50 anos** das primeiras eleições autárquicas democráticas, com iniciativas nos **308 municípios**. **Poder local comemora 50 anos de eleições com sessões em 308 municípios** [(link)](https://www.noticiasaominuto.com/pais/3098458/poder-local-comemora-50-anos-de-eleicoes-com-sessoes-em-308-municipios)
+- O Governo prepara uma reforma do ensino e pede um consenso alargado para alterar a educação. **Ministro da Educação pede consenso alargado para reformar ensino** [(link)](https://www.rtp.pt/noticias/noticiario-antena1/5h-ministro-da-educacao-pede-consenso-alargado-para-reformar-ensino_a1_1785021)
+- Militares da **GNR** e da **PSP** são acusados de tráfico de pessoas e de exploração de imigrantes em herdades do Alentejo. **GNR e PSP acusados de tráfico de pessoas e milícia privada** [(link)](https://observador.pt/2026/12/12/gnr-e-psp-acusados-de-trafico-de-pessoas-e-milicia-privada-em-herdades-do-alentejo-onde-imigrantes-eram-explorados/)
+- **Évora** prepara-se para assumir o título de Capital Europeia da Cultura em **2027**. **Évora vai ser Capital Europeia da Cultura com vagar e a pensar no futuro** [(link)](https://www.noticiasaominuto.com/pais/3098484/2027-evora-vai-ser-capital-europeia-da-cultura-com-vagar-e-a-pensar-no-futuro)
 
 ### 🌍 Mundo
-
-- O Congresso dos **EUA** aprova o orçamento e evita uma paralisação do Governo federal antes do Natal. [(link)](https://www.noticiasaominuto.com/mundo/3098437/congresso-dos-eua-aprova-orcamento-e-evita-a-paralisacao-do-estado-federal)
-- **Carles Puigdemont** regressa a Espanha após nove anos de exílio, com o objetivo de relançar o movimento independentista catalão. [(link)](https://www.noticiasaominuto.com/mundo/3098481/ex-presidente-catalao-carles-puigdemont-a-caminho-de-barcelona-apos-nove-anos-de-exilio)
-- **Donald Trump** reúne líderes do G20 em Miami depois de convidar **Vladimir Putin** e excluir a África do Sul. [(link)](https://www.noticiasaominuto.com/mundo/3098490/trump-reune-g20-em-miami-depois-de-convidar-putin-e-excluir-africa-do-sul)
-- A ONU alerta para um défice de **271 milhões de euros** na ajuda humanitária destinada a Moçambique. [(link)](https://www.noticiasaominuto.com/mundo/3098493/defice-de-271-milhoes-de-euros-na-ajuda-humanitaria-a-mocambique-diz-onu)
+- **Donald Trump** reúne líderes do G20 em Miami após convidar **Vladimir Putin** e excluir a África do Sul. **Trump reúne G20 em Miami depois de convidar Putin e excluir África do Sul** [(link)](https://www.noticiasaominuto.com/mundo/3098490/trump-reune-g20-em-miami-depois-de-convidar-putin-e-excluir-africa-do-sul)
+- **Carles Puigdemont** regressa a Espanha após nove anos de exílio para relançar o movimento independentista catalão. **Ex-presidente catalão Carles Puigdemont a caminho de Barcelona após nove anos de exílio** [(link)](https://www.noticiasaominuto.com/mundo/3098481/ex-presidente-catalao-carles-puigdemont-a-caminho-de-barcelona-apos-nove-anos-de-exilio)
+- A ONU alerta para um défice de **271 milhões de euros** na ajuda humanitária destinada a Moçambique. **Défice de 271 milhões de euros na ajuda humanitária a Moçambique** [(link)](https://www.noticiasaominuto.com/mundo/3098493/defice-de-271-milhoes-de-euros-na-ajuda-humanitaria-a-mocambique-diz-onu)
+- Os EUA registam quase **900 novos casos de sarampo** numa semana. **EUA registam 900 novos casos de sarampo em uma semana** [(link)](https://www.noticiasaominuto.com/mundo/3098426/eua-registam-900-novos-casos-de-sarampo-em-uma-semana)
 
 ### 💵 Economia
-
-- A hotelaria portuguesa prevê um Natal e uma passagem de ano mais fracos, apesar do contributo do mercado espanhol. [(link)](https://www.observador.pt/2026/12/12/espanhois-ajudam-natal-e-reveillon-mais-pessimista-na-hotelaria-este-ano/)
+- A hotelaria portuguesa prevê um Natal e uma passagem de ano mais fracos, apesar do contributo do mercado espanhol. **Espanhóis ajudam Natal e Réveillon mais pessimista na hotelaria este ano** [(link)](https://observador.pt/2026/12/12/espanhois-ajudam-natal-e-reveillon-mais-pessimista-na-hotelaria-este-ano/)
+- A União Europeia propõe eliminar a indústria das peles, deixando a decisão voluntária até **2033**. **UE propõe eliminação da indústria das peles** [(link)](https://www.publico.pt/2026/12/12/azul/noticia/ue-propoe-eliminacao-industria-peles-voluntaria-prazo-ate-2033-2198002)
 
 ### ⚽ Desporto
-
-- **Neemias Queta** ajuda os **Boston Celtics** a conquistar a **NBA Cup**. [(link)](https://www.noticiasaominuto.com/desporto/3098443/neemias-queta-ajuda-boston-celtics-a-conquistar-nba-cup-em-indianapolis)
+- **Neemias Queta** ajuda os **Boston Celtics** a conquistar a NBA Cup. **Neemias Queta ajuda Boston Celtics a conquistar NBA Cup** [(link)](https://www.noticiasaominuto.com/desporto/3098443/neemias-queta-ajuda-boston-celtics-a-conquistar-nba-cup-em-indianapolis)
+- O Autódromo Internacional do Algarve recebe seis grandes eventos em **2027**, incluindo o regresso da Fórmula 1. **Autódromo do Algarve recebe seis grandes eventos internacionais em 2027** [(link)](https://jornaleconomico.sapo.pt/noticias/autodromo-do-algarve-recebe-seis-grandes-eventos-internacionais-em-2027-com-regresso-da-formula-1/)

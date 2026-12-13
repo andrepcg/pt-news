@@ -1,0 +1,25 @@
+### 🗞️ Destaques
+- Uma explosão numa fábrica de explosivos na **Sérvia** provoca **11 mortos** e leva o país a decretar luto nacional. [(link)](https://observador.pt/2026/12/13/explosao-de-fabrica-de-explosivos-na-servia-matou-pelo-menos-11-pessoas-mais-de-1-770-ficaram-feridas-e-causas-estao-sob-investigacao/), [(link)](https://pt.euronews.com/2026/12/13/servia-decreta-luto-nacional-apos-explosao-mortal-em-fabrica-de-explosivos)
+- As autoridades localizam ao largo da Galiza uma avioneta com **três portugueses** no interior, após sete dias de buscas. [(link)](https://www.cmjornal.pt/portugal/detalhe/tragedia-na-galiza-avioneta-encontrada-a-76-metros-de-profundidade-com-os-tres-corpos-no-interior), [(link)](https://www.noticiasaominuto.com/pais/3098635/sete-dias-de-buscas-por-portugueses-que-se-que-sabe-sobre-queda-de-avioneta), [(link)](https://www.rtp.pt/noticias/noticiario-antena1/6h-autoridades-espanholas-tentam-recuperar-avioneta-caida-ao-mar_a1_1785155)
+
+### 🇵🇹 Portugal
+- **António José Seguro** inicia uma visita oficial à **Roménia**, onde se reúne com o homólogo e visita tropas. [(link)](https://www.noticiasaominuto.com/pais/3098742/seguro-reune-se-hoje-em-bucareste-com-homologo-romeno-antes-de-visita-as-tropas), [(link)](https://www.rtp.pt/noticias/noticiario-antena1/7h-presidente-da-republica-chega-hoje-a-romenia_a1_1785156)
+- Permanecem pendentes **900 processos** com mais de dez anos nos tribunais administrativos de primeira instância. [(link)](https://www.noticiasaominuto.com/pais/3098735/entrevista-900-casos-com-mais-de-10-anos-por-resolver-nos-tribunais-administrativos-de-1-instancia-caudio-e-video)
+- O líder dos tribunais administrativos afirma que os processos contra a **AIMA** estão a caminho da regularização e defende juízos especializados. [(link)](https://www.noticiasaominuto.com/pais/3098734/entrevista-entrada-de-processos-contra-a-aima-em-vias-de-regularizacao-conselho-superior-caudio-e-video), [(link)](https://www.noticiasaominuto.com/pais/3098732/entrevista-lider-dos-juizes-defende-criacao-de-juizos-especializados-em-urbanismo-e-outras-areas-caudio-e-video)
+- O **PCP** acusa o Governo de querer entregar a **TAP** a investidores alemães e a habitação à banca. [(link)](https://www.noticiasaominuto.com/politica/3098716/raimundo-acusa-governo-de-querer-dar-tap-aos-alemaes-e-habitacao-a-banca)
+
+### 🌍 Mundo
+- **Canadá e Índia** concluem um acordo de comércio livre, apresentado como marco na reconciliação entre os dois países. [(link)](https://www.noticiasaominuto.com/mundo/3098708/canada-e-india-selam-a-reconciliacao-com-um-acordo-de-comercio-livre)
+- A Índia aumenta em quase **50%** os lugares da Câmara Baixa e reserva um terço dos assentos às mulheres. [(link)](https://www.noticiasaominuto.com/mundo/3098743/modi-consegue-ampliacao-historica-da-camara-baixa-do-parlamento-indiano)
+- **Donald Trump** diz que não pondera uma intervenção militar iminente em **Cuba**, enquanto **Vladimir Putin** participa por videoconferência na cimeira do G20 em Miami. [(link)](https://www.noticiasaominuto.com/mundo/3098724/donald-trump-afirma-nao-estar-a-considerar-uma-acao-militar-iminente-em-cuba), [(link)](https://www.noticiasaominuto.com/mundo/3098725/trump-diz-que-putin-participa-no-g20-por-videoconferencia-em-miami)
+- A **Coreia do Norte** ameaça considerar bases japonesas de mísseis como alvos. [(link)](https://www.noticiasaominuto.com/mundo/3098721/pyongyang-ameaca-bases-japonesas-com-misseis-serao-alvos)
+
+### 💵 Economia
+- A entrega dos novos comboios da **CP** sofre atrasos devido a burocracia e a obras nas linhas. [(link)](https://www.publico.pt/2026/12/13/economia/noticia/burocracia-obras-linhas-travam-certificacao-novos-comboios-cp-2198063)
+- Analistas antecipam uma nova subida dos juros na próxima quinta-feira. [(link)](https://www.cmjornal.pt/economia/detalhe/juros-voltam-a-subir-ja-na-quinta-feira)
+- A Direção-Geral do Tesouro francês é atingida por um novo ciberataque, após roubos de dados no verão. [(link)](https://www.noticiasaominuto.com/economia/3098741/tesouro-frances-sofre-novo-ciberataque-apos-roubos-de-dados-no-verao)
+
+### ⚽ Desporto
+- **Cristiano Ronaldo** fica a **11 golos** dos mil na carreira. [(link)](https://www.noticiasaominuto.com/desporto/3098749/afinal-quando-cristiano-ronaldo-podera-chegar-aos-1000-golos), [(link)](https://www.noticiasaominuto.com/desporto/3098745/olha-me-nos-olhos-cristiano-ronaldo-pegado-com-velho-conhecido)
+- O **River Plate** conquista o campeonato argentino ao derrotar o Rosario Central nos penáltis. [(link)](https://www.record.pt/internacional/detalhe/river-plate-de-otamendi-sagra-se-campeao-argentino), [(link)](https://www.noticiasaominuto.com/desporto/3098738/river-plate-sagra-se-campeao-apos-vencer-rosario-central-nos-penaltis)
+- Os clubes profissionais isolam o **Benfica** na disputa pelos direitos audiovisuais e ameaçam pedir uma indemnização. [(link)](https://www.cmjornal.pt/desporto/futebol/detalhe/clubes-isolam-benfica-e-ameacam-com-pedido-de-indemnizacao-nos-direitos-audiovisuais)

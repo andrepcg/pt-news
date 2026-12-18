@@ -3,8 +3,6 @@ import { promises as fs } from 'fs';
 import Article from "../../components/Article";
 import Summary from '@/app/components/Summary';
 import { listOfDates, loadArticles, getSummary } from "../../utils";
-import Link from 'next/link'; // Import Link
-
 export default async function Page({ params }) {
   const { date } = await params;
   const articles = await loadArticles(date);
@@ -29,12 +27,12 @@ export default async function Page({ params }) {
       </ul>
       <div style={{ display: 'flex', justifyContent: 'space-between', margin: '10px 0' }}>
         {prevDate ? (
-          <Link href={`/date/${prevDate}`}>&larr; Dia Anterior ({prevDate})</Link>
+          <a href={`/date/${prevDate}`}>&larr; Dia Anterior ({prevDate})</a>
         ) : (
           <span>&nbsp;</span> // Placeholder for alignment
         )}
         {nextDate ? (
-          <Link href={`/date/${nextDate}`}>Próximo Dia ({nextDate}) &rarr;</Link>
+          <a href={`/date/${nextDate}`}>Próximo Dia ({nextDate}) &rarr;</a>
         ) : (
           <span>&nbsp;</span> // Placeholder for alignment
         )}

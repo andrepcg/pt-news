@@ -1,6 +1,4 @@
 import { promises as fs } from 'fs';
-import Link from 'next/link';
-
 import { getSummary } from "./utils";
 
 import Article from "./components/Article";
@@ -28,8 +26,8 @@ export default async function Home() {
 
       <nav aria-label="Navegação secundária">
         <ul className="links" style={{ marginBottom: '2rem' }}>
-          <li><Link href="/date">Notícias por data</Link></li>
-          <li><Link href="/tags">Notícias por tag</Link></li>
+          <li><a href="/date">Notícias por data</a></li>
+          <li><a href="/tags">Notícias por tag</a></li>
         </ul>
       </nav>
 

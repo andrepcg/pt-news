@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "find out \\( -name index.txt -o -name '__next*.txt' \\) -delete",
     "start": "next start",
     "lint": "eslint ."
   },

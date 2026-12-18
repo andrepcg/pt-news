@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { getAllTagsWithFrequency } from "../utils";
 
 export const metadata = {
@@ -18,9 +17,9 @@ export default async function Page() {
       <main>
         <div className="tag-list-container">
           {(tags || []).map(({ tag, frequency }) => (
-            <Link key={tag} href={`/tags/${encodeURIComponent(tag)}`} className="tag-list-item">
+            <a key={tag} href={`/tags/${encodeURIComponent(tag)}`} className="tag-list-item">
               {tag} <span className="tag-frequency">({frequency})</span>
-            </Link>
+            </a>
           ))}
         </div>
       </main>

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Article from "../../../components/Article";
 import DateNavigationSidebar from "../../../components/DateNavigationSidebar";
 import { getArticlesByTag, getAllTagsWithFrequency } from "../../../utils";
@@ -34,8 +33,8 @@ export default async function Page({ params }) {
       <h1>Notícias com a tag: {decodeURIComponent(tag)}</h1>
       <nav aria-label="Navegação">
         <ul className="links" style={{ marginBottom: '2rem' }}>
-          <li><Link href="/">Home</Link></li>
-          <li><Link href="/tags">Todas as Tags</Link></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/tags">Todas as Tags</a></li>
         </ul>
       </nav>
 
@@ -55,9 +54,9 @@ export default async function Page({ params }) {
             <nav aria-label="Paginação" style={{ marginBottom: '2rem' }}>
               <div style={{ display: 'flex', gap: '1rem', alignItems: 'center', flexWrap: 'wrap' }}>
                 {currentPage > 1 && (
-                  <Link href={`/tags/${encodeURIComponent(tag)}${currentPage > 2 ? `/${currentPage - 1}` : ''}`} className="pagination-link">
+                  <a href={`/tags/${encodeURIComponent(tag)}${currentPage > 2 ? `/${currentPage - 1}` : ''}`} className="pagination-link">
                     ← Anterior
-                  </Link>
+                  </a>
                 )}
 
                 <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
@@ -84,21 +83,21 @@ export default async function Page({ params }) {
                     }
 
                     return (
-                      <Link
+                      <a
                         key={pageNum}
                         href={`/tags/${encodeURIComponent(tag)}${pageNum > 1 ? `/${pageNum}` : ''}`}
                         style={{ padding: '0.25rem 0.5rem' }}
                       >
                         {pageNum}
-                      </Link>
+                      </a>
                     );
                   })}
                 </div>
 
                 {currentPage < totalPages && (
-                  <Link href={`/tags/${encodeURIComponent(tag)}/${currentPage + 1}`} className="pagination-link">
+                  <a href={`/tags/${encodeURIComponent(tag)}/${currentPage + 1}`} className="pagination-link">
                     Próxima →
-                  </Link>
+                  </a>
                 )}
               </div>
             </nav>
@@ -134,15 +133,15 @@ export default async function Page({ params }) {
             <nav aria-label="Paginação" style={{ marginTop: '2rem' }}>
               <div style={{ display: 'flex', gap: '1rem', alignItems: 'center', justifyContent: 'center' }}>
                 {currentPage > 1 && (
-                  <Link href={`/tags/${encodeURIComponent(tag)}${currentPage > 2 ? `/${currentPage - 1}` : ''}`} className="pagination-link">
+                  <a href={`/tags/${encodeURIComponent(tag)}${currentPage > 2 ? `/${currentPage - 1}` : ''}`} className="pagination-link">
                     ← Anterior
-                  </Link>
+                  </a>
                 )}
                 <span>Página {currentPage} de {totalPages}</span>
                 {currentPage < totalPages && (
-                  <Link href={`/tags/${encodeURIComponent(tag)}/${currentPage + 1}`} className="pagination-link">
+                  <a href={`/tags/${encodeURIComponent(tag)}/${currentPage + 1}`} className="pagination-link">
                     Próxima →
-                  </Link>
+                  </a>
                 )}
               </div>
             </nav>

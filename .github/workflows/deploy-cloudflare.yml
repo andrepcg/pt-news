@@ -1,7 +1,11 @@
-name: Deploy to Firebase Hosting
+name: Deploy to Cloudflare Pages
 
 on:
   workflow_dispatch:
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
@@ -13,7 +17,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
       - name: Install dependencies
@@ -26,10 +30,8 @@ jobs:
           NEXT_PUBLIC_MEILISEARCH_URL: ${{ vars.NEXT_PUBLIC_MEILISEARCH_URL }}
           NEXT_PUBLIC_MEILISEARCH_KEY: ${{ vars.NEXT_PUBLIC_MEILISEARCH_KEY }}
 
-      - name: Deploy to Firebase Hosting
-        uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-          channelId: live
-          projectId: ${{ vars.FIREBASE_PROJECT_ID }}
+      - name: Deploy to Cloudflare Pages
+        run: npx -y wrangler@4 pages deploy out --project-name=pt-news --branch=master --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

@@ -1,5 +1,3 @@
-import Link from 'next/link'
-
 function formatDate(date) {
   return new Date(date).toLocaleString('pt-PT', {
     year: 'numeric',
@@ -33,18 +31,18 @@ export default function Article({ title, tags = [], urls = [], date }) {
         {' · '}
         <span className='tags' itemProp="keywords">
           {tagsArray.map((t) => (
-            <Link key={t} href={`/tags/${t}`}>
+            <a key={t} href={`/tags/${t}`}>
               <span>{t}</span>
-            </Link>
+            </a>
           ))}
         </span>
       </p>
       <ul className='links'>
         {urlsArray.map((url) => (
           <li key={url}>
-            <Link href={url} itemProp="url">
+            <a href={url} itemProp="url">
               {extractHost(url)}
-            </Link>
+            </a>
           </li>
         ))}
       </ul>

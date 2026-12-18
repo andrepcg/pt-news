@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import { listOfDates, loadArticles } from "../utils";
 import DateNavigationSidebar from "../components/DateNavigationSidebar";
 import { formatDate, getMonthName, groupDatesByYearMonth } from "../dateUtils";
@@ -31,8 +29,8 @@ export default async function Page() {
       <h1>Notícias por data</h1>
       <nav aria-label="Navegação">
         <ul className="links" style={{ marginBottom: '2rem' }}>
-          <li><Link href="/">Home</Link></li>
-          <li><Link href="/tags">Notícias por tag</Link></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/tags">Notícias por tag</a></li>
         </ul>
       </nav>
 
@@ -58,10 +56,10 @@ export default async function Page() {
 
                       <div className="tag-list-container">
                         {datesInMonth.map(({ date, count }) => (
-                          <Link key={date} href={`/date/${date}`} className="tag-list-item">
+                          <a key={date} href={`/date/${date}`} className="tag-list-item">
                             <span>{formatDate(date)}</span>
                             <span className="tag-frequency">{count}</span>
-                          </Link>
+                          </a>
                         ))}
                       </div>
                     </section>

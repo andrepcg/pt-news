@@ -1,0 +1,28 @@
+### 🗞️ Destaques
+
+- **Portugal** prepara incentivos financeiros para apoiar o regresso de imigrantes aos países de origem. — *Portugal prepara incentivos financeiros para o regresso de imigrantes aos países de origem* [(link)](https://www.publico.pt/2026/12/26/publico-brasil/noticia/portugal-dara-incentivos-financeiros-imigrantes-retornarem-paises-origem-2199449)
+- Um incêndio num lar de idosos em **Porto Belo, Brasil**, provoca pelo menos **13 mortos**, segundo as informações disponíveis. — *Incêndio em lar de idosos no sul do Brasil faz pelo menos 13 mortos* [(link)](https://www.noticiasaominuto.com/mundo/3105076/incendio-em-lar-de-idosos-em-porto-belo-causa-pelo-menos-13-mortos) [(link)](https://www.rtp.pt/noticias/noticiario-antena1/04h-incendio-num-lar-de-idosos-no-sul-do-brasil-faz-13-mortos_a1_1787786) [(link)](https://rr.pt/noticia/mundo/2026/12/26/brasil-incendio-em-lar-de-idosos-faz-pelo-menos-14-mortos/498911/?utm_medium=rss)
+- **Pequim** ameaça retaliar contra novas restrições norte-americanas às exportações de semicondutores. — *China ameaça retaliar contra restrições norte-americanas aos semicondutores* [(link)](https://www.noticiasaominuto.com/tech/3105082/china-preve-caos-com-restricoes-a-chips-se-trump-promulgar-lei) [(link)](https://www.cmjornal.pt/mundo/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores)
+
+### 🇵🇹 Portugal
+
+- Um novo sistema vai monitorizar o desempenho de cerca de **5.200 escolas**, com informação sobre a atividade e os resultados escolares. — *Novo sistema vai monitorizar o desempenho de milhares de escolas* [(link)](https://www.publico.pt/2026/12/26/sociedade/noticia/nasa-admiravel-mundo-novo-monitorizar-diaadia-5200-escolas-partir-ecra-2199332) [(link)](https://www.publico.pt/2026/12/26/sociedade/noticia/novo-sistema-informacao-vai-medir-faz-diferenca-desempenho-escola-2199250)
+- A entrega de câmaras corporais às forças policiais é adiada para **2027**, enquanto os dispositivos de eletrochoque começam a chegar. — *Entrega de câmaras corporais às polícias é adiada para 2027* [(link)](https://www.publico.pt/2026/12/26/sociedade/noticia/entrega-bodycams-policias-derrapa-2027-armas-tasers-ja-estao-chegar-2199126)
+- As obras da **Linha Rubi** avançam na ligação intermodal entre o Porto e Gaia. — *Obras da Linha Rubi avançam na ligação entre Porto e Gaia* [(link)](https://www.noticiasaominuto.com/pais/3105083/obras-da-linha-rubi-avancam-para-rede-intermodal-entre-porto-e-gaia)
+- O IPMA prolonga o aviso laranja devido à chuva forte em **São Miguel e Santa Maria**. — *IPMA prolonga aviso laranja devido a chuva forte nos Açores* [(link)](https://www.noticiasaominuto.com/pais/3105070/ipma-prolonga-aviso-laranja-de-chuva-forte-em-sao-miguel-e-santa-maria) [(link)](https://www.cmjornal.pt/sociedade/clima/detalhe/ipma-prolonga-aviso-laranja-de-chuva-forte-em-sao-miguel-e-santa-maria)
+
+### 🌍 Mundo
+
+- Deslizamentos no norte do **Equador** provocam **17 mortos**, segundo o ministro responsável. — *Deslizamentos no norte do Equador provocam 17 mortos* [(link)](https://www.noticiasaominuto.com/mundo/3105073/deslizamentos-no-norte-do-equador-causam-17-mortos-diz-ministro) [(link)](https://www.rtp.pt/noticias/noticiario-antena1/06h-deslizamentos-no-norte-do-equador-causam-17-mortos_a1_1787792)
+- Uma ONG iraniana afirma que **7.068 pessoas** morreram durante a vaga de protestos, sem confirmação oficial independente no título divulgado. — *ONG iraniana diz que mais de 7.000 pessoas morreram durante protestos* [(link)](https://www.noticiasaominuto.com/mundo/3105068/irao-relatorio-de-ong-indica-que-7068-pessoas-morreram-durante-vaga-de-protestos)
+- A Rússia rejeita prolongar o cessar-fogo na **Ucrânia**. — *Rússia rejeita prolongar o cessar-fogo na Ucrânia* [(link)](https://www.cmjornal.pt/mais-cm/especiais/guerra-na-ucrania/detalhe/russia-resiste-a-apelos-para-prolongar-cessar-fogo)
+- Um ataque do **Boko Haram** no Chade mata **56 militares**. — *Ataque do Boko Haram no Chade mata 56 militares* [(link)](https://www.noticiasaominuto.com/mundo/3105099/exercito-do-chade-56-militares-mortos-em-ataque-do-boko-haram)
+- **China, Myanmar e Tailândia** detêm **478 suspeitos** de burlas informáticas numa operação conjunta. — *China, Myanmar e Tailândia detêm 478 suspeitos de burlas informáticas* [(link)](https://www.noticiasaominuto.com/mundo/3105078/china-myanmar-e-tailandia-detem-478-suspeitos-de-burlas-informaticas) [(link)](https://www.cmjornal.pt/mundo/detalhe/china-myanmar-e-tailandia-detem-478-suspeitos-de-burlas-informaticas)
+
+### 💵 Economia
+
+- O Ministério Público investiga contratos milionários do **Novo Banco**. — *Ministério Público investiga contratos milionários do Novo Banco* [(link)](https://www.cmjornal.pt/portugal/detalhe/justica-investiga-contratos-milionarios-do-novo-banco)
+
+### ⚽ Desporto
+
+- **Benfica** e **Sporting** preparam o dérbi da Luz, com dúvidas sobre jogadores disponíveis e opções táticas. — *Benfica e Sporting preparam dérbi decisivo na Luz* [(link)](https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/vangelis-pavlidis-vs-luis-suarez-o-derbi-espera-por-eles) [(link)](https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/confianca-no-regresso-de-rafa-e-duran-para-o-derbi) [(link)](https://www.cmjornal.pt/desporto/futebol/detalhe/paulo-fonseca-ataca-derbi-da-luz-com-tres-centrais) [(link)](https://www.noticiasaominuto.com/desporto/3104271/palhinha-junta-se-ao-clube-dos-craques-que-viveram-o-derbi-como-poucos)
